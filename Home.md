@@ -8,7 +8,7 @@ ChatGPT, developed by OpenAI, is a chatbot that employs a large language model t
 
 ## 2. [Bard AI](https://bard.google.com/)
 
-Bard AI, an experimental service by Google, utilizes LaMDA, a large language model, to provide fresh and high-quality responses to complex topics. Users can use Bard to gain insights into various subjects.
+Bard AI, an experimental service by Google, utilizes Gemini Pro, a large language model, to provide fresh and high-quality responses to complex topics. Users can use Bard to gain insights into various subjects.
 
 ## 3. [Microsoft Copilot](https://copilot.microsoft.com/)
 
