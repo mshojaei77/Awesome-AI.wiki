@@ -90,7 +90,7 @@ Ora AI is a chatbot platform for creating and managing chatbots for various purp
 
 AI Chatting is a web-based tool allowing users to chat with various AI models from AI Chatting, a company developing natural language processing models and applications. Users can engage in conversations on topics such as trivia, jokes, stories, choosing from different model sizes.
 
-## 23. [`H2O`](https://h2o.ai/)
+## 23. [H2O](https://h2o.ai/)
 
 H2O is an open-source platform providing access to state-of-the-art machine learning and deep learning models and algorithms. Users can build applications for data analysis, prediction, classification, and regression, exploring and testing different models through the web interface.
 
