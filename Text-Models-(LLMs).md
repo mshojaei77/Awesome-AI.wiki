@@ -52,7 +52,7 @@ ReMM SLERP is a large language model created by Undi95, an independent researche
 
 These are text models that are owned and controlled by a company or an organization, and require a license or an API key to access. They are usually hosted on a cloud platform, and can be accessed via APIs or web interfaces.
 
-## Claude v2.1
+### Claude v2.1
 Claude v2.1 is the latest model from Anthropic, available over API in their Console and powering their claude.ai chat experience. It delivers advancements in key capabilities for enterprises, including an industry-leading 200K token context window, significant reductions in rates of model hallucination, system prompts, and a new beta feature: tool use¹.
 
 ### GPT-4
